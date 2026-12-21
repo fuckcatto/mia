@@ -1,0 +1,30 @@
+{
+  "id": "circuit-relay",
+  "version": "1.0.0",
+  "title": "Circuit Relay",
+  "description": "Rotate wire tiles to connect a source and receiver.",
+  "genres": [
+    "puzzle"
+  ],
+  "selected": true,
+  "author": "MIA",
+  "source": "https://github.com/fuckcatto/mia",
+  "license": "MIT",
+  "permissions": {
+    "reviewed": true,
+    "evidence": "https://github.com/fuckcatto/mia/blob/main/LICENSE",
+    "reviewer": "MIA first-party release"
+  },
+  "files": {
+    "game": {
+      "path": "packages/circuit-relay/1.0.0/game.html",
+      "sha256": "b6ca40bac37c79e50f2c5fc3655e190b6875a6cb6d96e60d4bb01aea40cba33c",
+      "bytes": 3247
+    },
+    "license": {
+      "path": "packages/circuit-relay/1.0.0/LICENSE.txt",
+      "sha256": "3b1414267336f92e224ca0629e592237dce6091c9bb57fdd572e2d7a7d106379",
+      "bytes": 1073
+    }
+  }
+}

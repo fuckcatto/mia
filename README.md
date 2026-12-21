@@ -5,22 +5,40 @@ A browser-game preservation and distribution project. MIA records and packages
 games whose developers permit redistribution, so authorized releases can be
 preserved beyond the lifespan of their original host.
 
-## Current milestone — 0.1.0
+## Current milestone — starter collection
 
 This is the first repository implementation. It has a local package registrar,
 immutable release paths, SHA-256 integrity verification, generated catalogs,
-a browser SDK, and a CI workflow. The real game catalog starts empty.
-The original Signal Tiles test fixture is isolated from the release catalog.
+a browser SDK, and a CI workflow. Two original MIA games populate the initial
+collection: Circuit Relay (puzzle) and Orbit Courier (arcade). Both include
+source, license, checksums and version-specific interaction tests. Signal Tiles
+remains isolated as a unit-test fixture. External candidates are tracked
+separately in [source review](docs/source-review.md).
 
 ## Quick start
 
-Requires Node.js 24+. No npm dependencies are needed for the initial tooling.
+Requires Node.js 24+. No npm dependencies are needed for the registry tooling.
+Browser validation uses Playwright as a development dependency.
 
 ```sh
 npm test
 npm run verify
 npm run demo
 ```
+
+For real browser validation, run:
+
+```sh
+npm install
+npx playwright install chromium
+npm run test:browser
+```
+
+CI runs the same checks on desktop and mobile Chromium profiles, including
+SDK links, game interaction, state changes, layout, and page errors. Each
+release needs an explicit version-specific scenario before it passes CI.
+The tests serve only catalog-listed pages and reject external requests; they
+are compatibility tests, not a comprehensive security audit.
 
 The demo writes an original, MIT-licensed HTML puzzle and a manifest to
 `.demo/`. Open `.demo/packages/signal-tiles/0.1.0/game.html` in a browser
