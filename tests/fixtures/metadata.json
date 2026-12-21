@@ -1,0 +1,16 @@
+{
+  "id": "signal-tiles",
+  "version": "0.1.0",
+  "title": "Signal Tiles (test fixture)",
+  "description": "An original tiny pattern-matching puzzle used solely to verify MIA packaging.",
+  "genres": ["puzzle"],
+  "selected": true,
+  "author": "MIA contributors",
+  "source": "https://example.invalid/mia-test-fixture",
+  "license": "MIT",
+  "permissions": {
+    "reviewed": true,
+    "evidence": "https://example.invalid/mia-test-fixture/LICENSE",
+    "reviewer": "First-party fixture, not an external rights review"
+  }
+}
